@@ -1,0 +1,21 @@
+{
+  "name": "navika-nest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup": "node --env-file-if-exists=.env.local scripts/setup.js",
+    "bot": "node --env-file-if-exists=.env.local scripts/bot.js",
+    "test": "node --env-file-if-exists=.env.local scripts/test.js"
+  },
+  "dependencies": {
+    "jose": "^6.3.1",
+    "next": "^16.5.3",
+    "nodemailer": "^11.4.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
